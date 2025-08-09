@@ -1,0 +1,1413 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Yousef_zydan\\source\\repos\\Courses_system\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{62394CAB-62E3-43D9-88B2-9E8F1CF09DA3}|Presentation\\Presentation.csproj|c:\\users\\yousef_zydan\\source\\repos\\courses_system\\presentation\\controllers\\student\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62394CAB-62E3-43D9-88B2-9E8F1CF09DA3}|Presentation\\Presentation.csproj|solutionrelative:presentation\\controllers\\student\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62394CAB-62E3-43D9-88B2-9E8F1CF09DA3}|Presentation\\Presentation.csproj|c:\\users\\yousef_zydan\\source\\repos\\courses_system\\presentation\\controllers\\hr\\hrsystemcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62394CAB-62E3-43D9-88B2-9E8F1CF09DA3}|Presentation\\Presentation.csproj|solutionrelative:presentation\\controllers\\hr\\hrsystemcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62394CAB-62E3-43D9-88B2-9E8F1CF09DA3}|Presentation\\Presentation.csproj|c:\\users\\yousef_zydan\\source\\repos\\courses_system\\presentation\\controllers\\cource\\courcecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62394CAB-62E3-43D9-88B2-9E8F1CF09DA3}|Presentation\\Presentation.csproj|solutionrelative:presentation\\controllers\\cource\\courcecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62394CAB-62E3-43D9-88B2-9E8F1CF09DA3}|Presentation\\Presentation.csproj|c:\\users\\yousef_zydan\\source\\repos\\courses_system\\presentation\\controllers\\enrollement\\enrollmentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62394CAB-62E3-43D9-88B2-9E8F1CF09DA3}|Presentation\\Presentation.csproj|solutionrelative:presentation\\controllers\\enrollement\\enrollmentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62394CAB-62E3-43D9-88B2-9E8F1CF09DA3}|Presentation\\Presentation.csproj|c:\\users\\yousef_zydan\\source\\repos\\courses_system\\presentation\\controllers\\auth\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62394CAB-62E3-43D9-88B2-9E8F1CF09DA3}|Presentation\\Presentation.csproj|solutionrelative:presentation\\controllers\\auth\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1347D14-F274-4A99-8B53-75128903B220}|Infrastructure\\Infrastructure.csproj|c:\\users\\yousef_zydan\\source\\repos\\courses_system\\infrastructure\\services\\student\\studentservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D1347D14-F274-4A99-8B53-75128903B220}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\services\\student\\studentservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B009933-FAD7-4FC9-9528-C5D7A86CD886}|Application\\Application.csproj|c:\\users\\yousef_zydan\\source\\repos\\courses_system\\application\\common\\interfaces\\istudentservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B009933-FAD7-4FC9-9528-C5D7A86CD886}|Application\\Application.csproj|solutionrelative:application\\common\\interfaces\\istudentservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1347D14-F274-4A99-8B53-75128903B220}|Infrastructure\\Infrastructure.csproj|c:\\users\\yousef_zydan\\source\\repos\\courses_system\\infrastructure\\services\\enrollement\\enrollementservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D1347D14-F274-4A99-8B53-75128903B220}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\services\\enrollement\\enrollementservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B009933-FAD7-4FC9-9528-C5D7A86CD886}|Application\\Application.csproj|c:\\users\\yousef_zydan\\source\\repos\\courses_system\\application\\common\\interfaces\\ienrollementservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B009933-FAD7-4FC9-9528-C5D7A86CD886}|Application\\Application.csproj|solutionrelative:application\\common\\interfaces\\ienrollementservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1347D14-F274-4A99-8B53-75128903B220}|Infrastructure\\Infrastructure.csproj|c:\\users\\yousef_zydan\\source\\repos\\courses_system\\infrastructure\\services\\course\\courceservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D1347D14-F274-4A99-8B53-75128903B220}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\services\\course\\courceservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1347D14-F274-4A99-8B53-75128903B220}|Infrastructure\\Infrastructure.csproj|c:\\users\\yousef_zydan\\source\\repos\\courses_system\\infrastructure\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D1347D14-F274-4A99-8B53-75128903B220}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB1A084A-7C98-474C-9A81-FD2C863F2924}|Courses_system\\Courses_system.csproj|c:\\users\\yousef_zydan\\source\\repos\\courses_system\\courses_system\\courses_system.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{EB1A084A-7C98-474C-9A81-FD2C863F2924}|Courses_system\\Courses_system.csproj|solutionrelative:courses_system\\courses_system.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1347D14-F274-4A99-8B53-75128903B220}|Infrastructure\\Infrastructure.csproj|c:\\users\\yousef_zydan\\source\\repos\\courses_system\\infrastructure\\services\\hrsystem\\hrsystemservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D1347D14-F274-4A99-8B53-75128903B220}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\services\\hrsystem\\hrsystemservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B009933-FAD7-4FC9-9528-C5D7A86CD886}|Application\\Application.csproj|c:\\users\\yousef_zydan\\source\\repos\\courses_system\\application\\common\\interfaces\\icourceservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B009933-FAD7-4FC9-9528-C5D7A86CD886}|Application\\Application.csproj|solutionrelative:application\\common\\interfaces\\icourceservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B009933-FAD7-4FC9-9528-C5D7A86CD886}|Application\\Application.csproj|c:\\users\\yousef_zydan\\source\\repos\\courses_system\\application\\common\\interfaces\\icurrentuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B009933-FAD7-4FC9-9528-C5D7A86CD886}|Application\\Application.csproj|solutionrelative:application\\common\\interfaces\\icurrentuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B009933-FAD7-4FC9-9528-C5D7A86CD886}|Application\\Application.csproj|c:\\users\\yousef_zydan\\source\\repos\\courses_system\\application\\common\\interfaces\\ihrsystemservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B009933-FAD7-4FC9-9528-C5D7A86CD886}|Application\\Application.csproj|solutionrelative:application\\common\\interfaces\\ihrsystemservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B009933-FAD7-4FC9-9528-C5D7A86CD886}|Application\\Application.csproj|c:\\users\\yousef_zydan\\source\\repos\\courses_system\\application\\student\\command\\create\\createstudentdtohandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B009933-FAD7-4FC9-9528-C5D7A86CD886}|Application\\Application.csproj|solutionrelative:application\\student\\command\\create\\createstudentdtohandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B009933-FAD7-4FC9-9528-C5D7A86CD886}|Application\\Application.csproj|c:\\users\\yousef_zydan\\source\\repos\\courses_system\\application\\student\\command\\create\\createstudentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B009933-FAD7-4FC9-9528-C5D7A86CD886}|Application\\Application.csproj|solutionrelative:application\\student\\command\\create\\createstudentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B009933-FAD7-4FC9-9528-C5D7A86CD886}|Application\\Application.csproj|c:\\users\\yousef_zydan\\source\\repos\\courses_system\\application\\course\\command\\create\\createcoursedtohandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B009933-FAD7-4FC9-9528-C5D7A86CD886}|Application\\Application.csproj|solutionrelative:application\\course\\command\\create\\createcoursedtohandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B009933-FAD7-4FC9-9528-C5D7A86CD886}|Application\\Application.csproj|c:\\users\\yousef_zydan\\source\\repos\\courses_system\\application\\enrollement\\command\\update\\updateenrollementdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B009933-FAD7-4FC9-9528-C5D7A86CD886}|Application\\Application.csproj|solutionrelative:application\\enrollement\\command\\update\\updateenrollementdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B009933-FAD7-4FC9-9528-C5D7A86CD886}|Application\\Application.csproj|c:\\users\\yousef_zydan\\source\\repos\\courses_system\\application\\enrollement\\command\\update\\updateenrollementdtohandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B009933-FAD7-4FC9-9528-C5D7A86CD886}|Application\\Application.csproj|solutionrelative:application\\enrollement\\command\\update\\updateenrollementdtohandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B009933-FAD7-4FC9-9528-C5D7A86CD886}|Application\\Application.csproj|c:\\users\\yousef_zydan\\source\\repos\\courses_system\\application\\enrollement\\query\\read\\getallenrollementshandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B009933-FAD7-4FC9-9528-C5D7A86CD886}|Application\\Application.csproj|solutionrelative:application\\enrollement\\query\\read\\getallenrollementshandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B009933-FAD7-4FC9-9528-C5D7A86CD886}|Application\\Application.csproj|c:\\users\\yousef_zydan\\source\\repos\\courses_system\\application\\enrollement\\query\\read\\getallenrollements.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B009933-FAD7-4FC9-9528-C5D7A86CD886}|Application\\Application.csproj|solutionrelative:application\\enrollement\\query\\read\\getallenrollements.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B009933-FAD7-4FC9-9528-C5D7A86CD886}|Application\\Application.csproj|c:\\users\\yousef_zydan\\source\\repos\\courses_system\\application\\enrollement\\query\\read\\enrollementdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B009933-FAD7-4FC9-9528-C5D7A86CD886}|Application\\Application.csproj|solutionrelative:application\\enrollement\\query\\read\\enrollementdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B009933-FAD7-4FC9-9528-C5D7A86CD886}|Application\\Application.csproj|c:\\users\\yousef_zydan\\source\\repos\\courses_system\\application\\enrollement\\command\\create\\createenrollementdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B009933-FAD7-4FC9-9528-C5D7A86CD886}|Application\\Application.csproj|solutionrelative:application\\enrollement\\command\\create\\createenrollementdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B009933-FAD7-4FC9-9528-C5D7A86CD886}|Application\\Application.csproj|c:\\users\\yousef_zydan\\source\\repos\\courses_system\\application\\enrollement\\command\\delete\\deleteenrollementhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B009933-FAD7-4FC9-9528-C5D7A86CD886}|Application\\Application.csproj|solutionrelative:application\\enrollement\\command\\delete\\deleteenrollementhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B009933-FAD7-4FC9-9528-C5D7A86CD886}|Application\\Application.csproj|c:\\users\\yousef_zydan\\source\\repos\\courses_system\\application\\enrollement\\command\\delete\\deleteenrollement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B009933-FAD7-4FC9-9528-C5D7A86CD886}|Application\\Application.csproj|solutionrelative:application\\enrollement\\command\\delete\\deleteenrollement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B009933-FAD7-4FC9-9528-C5D7A86CD886}|Application\\Application.csproj|c:\\users\\yousef_zydan\\source\\repos\\courses_system\\application\\enrollement\\command\\create\\createenrollementdtohandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B009933-FAD7-4FC9-9528-C5D7A86CD886}|Application\\Application.csproj|solutionrelative:application\\enrollement\\command\\create\\createenrollementdtohandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F394FC7-69C3-4FF3-8C56-9DAD0BBBE33A}|Domain\\Domain.csproj|c:\\users\\yousef_zydan\\source\\repos\\courses_system\\domain\\entities\\enrollment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F394FC7-69C3-4FF3-8C56-9DAD0BBBE33A}|Domain\\Domain.csproj|solutionrelative:domain\\entities\\enrollment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B009933-FAD7-4FC9-9528-C5D7A86CD886}|Application\\Application.csproj|c:\\users\\yousef_zydan\\source\\repos\\courses_system\\application\\student\\query\\get\\getallstudentshandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B009933-FAD7-4FC9-9528-C5D7A86CD886}|Application\\Application.csproj|solutionrelative:application\\student\\query\\get\\getallstudentshandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B009933-FAD7-4FC9-9528-C5D7A86CD886}|Application\\Application.csproj|c:\\users\\yousef_zydan\\source\\repos\\courses_system\\application\\student\\query\\get\\getallstudents.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B009933-FAD7-4FC9-9528-C5D7A86CD886}|Application\\Application.csproj|solutionrelative:application\\student\\query\\get\\getallstudents.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B009933-FAD7-4FC9-9528-C5D7A86CD886}|Application\\Application.csproj|c:\\users\\yousef_zydan\\source\\repos\\courses_system\\application\\student\\query\\get\\studentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B009933-FAD7-4FC9-9528-C5D7A86CD886}|Application\\Application.csproj|solutionrelative:application\\student\\query\\get\\studentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B009933-FAD7-4FC9-9528-C5D7A86CD886}|Application\\Application.csproj|c:\\users\\yousef_zydan\\source\\repos\\courses_system\\application\\student\\command\\update\\updatestudentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B009933-FAD7-4FC9-9528-C5D7A86CD886}|Application\\Application.csproj|solutionrelative:application\\student\\command\\update\\updatestudentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B009933-FAD7-4FC9-9528-C5D7A86CD886}|Application\\Application.csproj|c:\\users\\yousef_zydan\\source\\repos\\courses_system\\application\\student\\command\\update\\updatestudentdtohandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B009933-FAD7-4FC9-9528-C5D7A86CD886}|Application\\Application.csproj|solutionrelative:application\\student\\command\\update\\updatestudentdtohandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B009933-FAD7-4FC9-9528-C5D7A86CD886}|Application\\Application.csproj|c:\\users\\yousef_zydan\\source\\repos\\courses_system\\application\\student\\command\\delete\\deletestudenthandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B009933-FAD7-4FC9-9528-C5D7A86CD886}|Application\\Application.csproj|solutionrelative:application\\student\\command\\delete\\deletestudenthandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B009933-FAD7-4FC9-9528-C5D7A86CD886}|Application\\Application.csproj|c:\\users\\yousef_zydan\\source\\repos\\courses_system\\application\\student\\command\\delete\\deletestudent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B009933-FAD7-4FC9-9528-C5D7A86CD886}|Application\\Application.csproj|solutionrelative:application\\student\\command\\delete\\deletestudent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F394FC7-69C3-4FF3-8C56-9DAD0BBBE33A}|Domain\\Domain.csproj|c:\\users\\yousef_zydan\\source\\repos\\courses_system\\domain\\entities\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F394FC7-69C3-4FF3-8C56-9DAD0BBBE33A}|Domain\\Domain.csproj|solutionrelative:domain\\entities\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B009933-FAD7-4FC9-9528-C5D7A86CD886}|Application\\Application.csproj|c:\\users\\yousef_zydan\\source\\repos\\courses_system\\application\\course\\query\\get\\courcedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B009933-FAD7-4FC9-9528-C5D7A86CD886}|Application\\Application.csproj|solutionrelative:application\\course\\query\\get\\courcedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B009933-FAD7-4FC9-9528-C5D7A86CD886}|Application\\Application.csproj|c:\\users\\yousef_zydan\\source\\repos\\courses_system\\application\\course\\query\\get\\getallcources.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B009933-FAD7-4FC9-9528-C5D7A86CD886}|Application\\Application.csproj|solutionrelative:application\\course\\query\\get\\getallcources.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B009933-FAD7-4FC9-9528-C5D7A86CD886}|Application\\Application.csproj|c:\\users\\yousef_zydan\\source\\repos\\courses_system\\application\\course\\query\\get\\getallcourceshandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B009933-FAD7-4FC9-9528-C5D7A86CD886}|Application\\Application.csproj|solutionrelative:application\\course\\query\\get\\getallcourceshandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B009933-FAD7-4FC9-9528-C5D7A86CD886}|Application\\Application.csproj|c:\\users\\yousef_zydan\\source\\repos\\courses_system\\application\\course\\command\\update\\updatecourcedtohandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B009933-FAD7-4FC9-9528-C5D7A86CD886}|Application\\Application.csproj|solutionrelative:application\\course\\command\\update\\updatecourcedtohandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B009933-FAD7-4FC9-9528-C5D7A86CD886}|Application\\Application.csproj|c:\\users\\yousef_zydan\\source\\repos\\courses_system\\application\\course\\command\\update\\updatecourcedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B009933-FAD7-4FC9-9528-C5D7A86CD886}|Application\\Application.csproj|solutionrelative:application\\course\\command\\update\\updatecourcedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B009933-FAD7-4FC9-9528-C5D7A86CD886}|Application\\Application.csproj|c:\\users\\yousef_zydan\\source\\repos\\courses_system\\application\\course\\command\\delete\\deletecourcehandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B009933-FAD7-4FC9-9528-C5D7A86CD886}|Application\\Application.csproj|solutionrelative:application\\course\\command\\delete\\deletecourcehandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B009933-FAD7-4FC9-9528-C5D7A86CD886}|Application\\Application.csproj|c:\\users\\yousef_zydan\\source\\repos\\courses_system\\application\\course\\command\\delete\\deletecource.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B009933-FAD7-4FC9-9528-C5D7A86CD886}|Application\\Application.csproj|solutionrelative:application\\course\\command\\delete\\deletecource.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B009933-FAD7-4FC9-9528-C5D7A86CD886}|Application\\Application.csproj|c:\\users\\yousef_zydan\\source\\repos\\courses_system\\application\\course\\command\\create\\createcoursedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B009933-FAD7-4FC9-9528-C5D7A86CD886}|Application\\Application.csproj|solutionrelative:application\\course\\command\\create\\createcoursedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B009933-FAD7-4FC9-9528-C5D7A86CD886}|Application\\Application.csproj|c:\\users\\yousef_zydan\\source\\repos\\courses_system\\application\\application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{1B009933-FAD7-4FC9-9528-C5D7A86CD886}|Application\\Application.csproj|solutionrelative:application\\application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B009933-FAD7-4FC9-9528-C5D7A86CD886}|Application\\Application.csproj|c:\\users\\yousef_zydan\\source\\repos\\courses_system\\application\\mapping\\mappingprof.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B009933-FAD7-4FC9-9528-C5D7A86CD886}|Application\\Application.csproj|solutionrelative:application\\mapping\\mappingprof.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F394FC7-69C3-4FF3-8C56-9DAD0BBBE33A}|Domain\\Domain.csproj|c:\\users\\yousef_zydan\\source\\repos\\courses_system\\domain\\entities\\course.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F394FC7-69C3-4FF3-8C56-9DAD0BBBE33A}|Domain\\Domain.csproj|solutionrelative:domain\\entities\\course.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F394FC7-69C3-4FF3-8C56-9DAD0BBBE33A}|Domain\\Domain.csproj|c:\\users\\yousef_zydan\\source\\repos\\courses_system\\domain\\entities\\hr.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F394FC7-69C3-4FF3-8C56-9DAD0BBBE33A}|Domain\\Domain.csproj|solutionrelative:domain\\entities\\hr.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B009933-FAD7-4FC9-9528-C5D7A86CD886}|Application\\Application.csproj|c:\\users\\yousef_zydan\\source\\repos\\courses_system\\application\\hrsystem\\command\\delete\\deletefromhrsystemhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B009933-FAD7-4FC9-9528-C5D7A86CD886}|Application\\Application.csproj|solutionrelative:application\\hrsystem\\command\\delete\\deletefromhrsystemhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B009933-FAD7-4FC9-9528-C5D7A86CD886}|Application\\Application.csproj|c:\\users\\yousef_zydan\\source\\repos\\courses_system\\application\\hrsystem\\command\\delete\\deletefromhrsystem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B009933-FAD7-4FC9-9528-C5D7A86CD886}|Application\\Application.csproj|solutionrelative:application\\hrsystem\\command\\delete\\deletefromhrsystem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B009933-FAD7-4FC9-9528-C5D7A86CD886}|Application\\Application.csproj|c:\\users\\yousef_zydan\\source\\repos\\courses_system\\application\\hrsystem\\command\\create\\createhrdtohandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B009933-FAD7-4FC9-9528-C5D7A86CD886}|Application\\Application.csproj|solutionrelative:application\\hrsystem\\command\\create\\createhrdtohandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1347D14-F274-4A99-8B53-75128903B220}|Infrastructure\\Infrastructure.csproj|c:\\users\\yousef_zydan\\source\\repos\\courses_system\\infrastructure\\services\\auth.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D1347D14-F274-4A99-8B53-75128903B220}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\services\\auth.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B009933-FAD7-4FC9-9528-C5D7A86CD886}|Application\\Application.csproj|c:\\users\\yousef_zydan\\source\\repos\\courses_system\\application\\auth\\query\\loginquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B009933-FAD7-4FC9-9528-C5D7A86CD886}|Application\\Application.csproj|solutionrelative:application\\auth\\query\\loginquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B009933-FAD7-4FC9-9528-C5D7A86CD886}|Application\\Application.csproj|c:\\users\\yousef_zydan\\source\\repos\\courses_system\\application\\auth\\command\\registerbyhrcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B009933-FAD7-4FC9-9528-C5D7A86CD886}|Application\\Application.csproj|solutionrelative:application\\auth\\command\\registerbyhrcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB1A084A-7C98-474C-9A81-FD2C863F2924}|Courses_system\\Courses_system.csproj|c:\\users\\yousef_zydan\\source\\repos\\courses_system\\courses_system\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB1A084A-7C98-474C-9A81-FD2C863F2924}|Courses_system\\Courses_system.csproj|solutionrelative:courses_system\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB1A084A-7C98-474C-9A81-FD2C863F2924}|Courses_system\\Courses_system.csproj|c:\\users\\yousef_zydan\\source\\repos\\courses_system\\courses_system\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{EB1A084A-7C98-474C-9A81-FD2C863F2924}|Courses_system\\Courses_system.csproj|solutionrelative:courses_system\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1347D14-F274-4A99-8B53-75128903B220}|Infrastructure\\Infrastructure.csproj|c:\\users\\yousef_zydan\\source\\repos\\courses_system\\infrastructure\\services\\jwt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D1347D14-F274-4A99-8B53-75128903B220}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\services\\jwt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B009933-FAD7-4FC9-9528-C5D7A86CD886}|Application\\Application.csproj|c:\\users\\yousef_zydan\\source\\repos\\courses_system\\application\\common\\interfaces\\ijwt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B009933-FAD7-4FC9-9528-C5D7A86CD886}|Application\\Application.csproj|solutionrelative:application\\common\\interfaces\\ijwt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B009933-FAD7-4FC9-9528-C5D7A86CD886}|Application\\Application.csproj|c:\\users\\yousef_zydan\\source\\repos\\courses_system\\application\\common\\interfaces\\iauth.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B009933-FAD7-4FC9-9528-C5D7A86CD886}|Application\\Application.csproj|solutionrelative:application\\common\\interfaces\\iauth.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B009933-FAD7-4FC9-9528-C5D7A86CD886}|Application\\Application.csproj|c:\\users\\yousef_zydan\\source\\repos\\courses_system\\application\\auth\\query\\loginqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B009933-FAD7-4FC9-9528-C5D7A86CD886}|Application\\Application.csproj|solutionrelative:application\\auth\\query\\loginqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B009933-FAD7-4FC9-9528-C5D7A86CD886}|Application\\Application.csproj|c:\\users\\yousef_zydan\\source\\repos\\courses_system\\application\\auth\\command\\registerbyhrcommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B009933-FAD7-4FC9-9528-C5D7A86CD886}|Application\\Application.csproj|solutionrelative:application\\auth\\command\\registerbyhrcommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B009933-FAD7-4FC9-9528-C5D7A86CD886}|Application\\Application.csproj|c:\\users\\yousef_zydan\\source\\repos\\courses_system\\application\\hrsystem\\command\\update\\edithrdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B009933-FAD7-4FC9-9528-C5D7A86CD886}|Application\\Application.csproj|solutionrelative:application\\hrsystem\\command\\update\\edithrdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B009933-FAD7-4FC9-9528-C5D7A86CD886}|Application\\Application.csproj|c:\\users\\yousef_zydan\\source\\repos\\courses_system\\application\\hrsystem\\command\\create\\createhrdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B009933-FAD7-4FC9-9528-C5D7A86CD886}|Application\\Application.csproj|solutionrelative:application\\hrsystem\\command\\create\\createhrdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B009933-FAD7-4FC9-9528-C5D7A86CD886}|Application\\Application.csproj|c:\\users\\yousef_zydan\\source\\repos\\courses_system\\application\\hrsystem\\query\\read\\getallhrqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B009933-FAD7-4FC9-9528-C5D7A86CD886}|Application\\Application.csproj|solutionrelative:application\\hrsystem\\query\\read\\getallhrqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B009933-FAD7-4FC9-9528-C5D7A86CD886}|Application\\Application.csproj|c:\\users\\yousef_zydan\\source\\repos\\courses_system\\application\\hrsystem\\query\\read\\getallhrquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B009933-FAD7-4FC9-9528-C5D7A86CD886}|Application\\Application.csproj|solutionrelative:application\\hrsystem\\query\\read\\getallhrquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B009933-FAD7-4FC9-9528-C5D7A86CD886}|Application\\Application.csproj|c:\\users\\yousef_zydan\\source\\repos\\courses_system\\application\\hrsystem\\command\\update\\edithrdtohandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B009933-FAD7-4FC9-9528-C5D7A86CD886}|Application\\Application.csproj|solutionrelative:application\\hrsystem\\command\\update\\edithrdtohandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B009933-FAD7-4FC9-9528-C5D7A86CD886}|Application\\Application.csproj|c:\\users\\yousef_zydan\\source\\repos\\courses_system\\application\\hrsystem\\query\\read\\hrdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B009933-FAD7-4FC9-9528-C5D7A86CD886}|Application\\Application.csproj|solutionrelative:application\\hrsystem\\query\\read\\hrdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B009933-FAD7-4FC9-9528-C5D7A86CD886}|Application\\Application.csproj|c:\\users\\yousef_zydan\\source\\repos\\courses_system\\application\\messages\\iquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B009933-FAD7-4FC9-9528-C5D7A86CD886}|Application\\Application.csproj|solutionrelative:application\\messages\\iquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B009933-FAD7-4FC9-9528-C5D7A86CD886}|Application\\Application.csproj|c:\\users\\yousef_zydan\\source\\repos\\courses_system\\application\\messages\\iqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B009933-FAD7-4FC9-9528-C5D7A86CD886}|Application\\Application.csproj|solutionrelative:application\\messages\\iqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B009933-FAD7-4FC9-9528-C5D7A86CD886}|Application\\Application.csproj|c:\\users\\yousef_zydan\\source\\repos\\courses_system\\application\\messages\\icommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B009933-FAD7-4FC9-9528-C5D7A86CD886}|Application\\Application.csproj|solutionrelative:application\\messages\\icommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B009933-FAD7-4FC9-9528-C5D7A86CD886}|Application\\Application.csproj|c:\\users\\yousef_zydan\\source\\repos\\courses_system\\application\\messages\\icommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B009933-FAD7-4FC9-9528-C5D7A86CD886}|Application\\Application.csproj|solutionrelative:application\\messages\\icommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1347D14-F274-4A99-8B53-75128903B220}|Infrastructure\\Infrastructure.csproj|c:\\users\\yousef_zydan\\source\\repos\\courses_system\\infrastructure\\services\\currentuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D1347D14-F274-4A99-8B53-75128903B220}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\services\\currentuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62394CAB-62E3-43D9-88B2-9E8F1CF09DA3}|Presentation\\Presentation.csproj|c:\\users\\yousef_zydan\\source\\repos\\courses_system\\presentation\\controllers\\base\\apicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62394CAB-62E3-43D9-88B2-9E8F1CF09DA3}|Presentation\\Presentation.csproj|solutionrelative:presentation\\controllers\\base\\apicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62394CAB-62E3-43D9-88B2-9E8F1CF09DA3}|Presentation\\Presentation.csproj|c:\\users\\yousef_zydan\\source\\repos\\courses_system\\presentation\\presentation.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{62394CAB-62E3-43D9-88B2-9E8F1CF09DA3}|Presentation\\Presentation.csproj|solutionrelative:presentation\\presentation.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F394FC7-69C3-4FF3-8C56-9DAD0BBBE33A}|Domain\\Domain.csproj|c:\\users\\yousef_zydan\\source\\repos\\courses_system\\domain\\shared\\resultt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F394FC7-69C3-4FF3-8C56-9DAD0BBBE33A}|Domain\\Domain.csproj|solutionrelative:domain\\shared\\resultt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F394FC7-69C3-4FF3-8C56-9DAD0BBBE33A}|Domain\\Domain.csproj|c:\\users\\yousef_zydan\\source\\repos\\courses_system\\domain\\shared\\result.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F394FC7-69C3-4FF3-8C56-9DAD0BBBE33A}|Domain\\Domain.csproj|solutionrelative:domain\\shared\\result.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F394FC7-69C3-4FF3-8C56-9DAD0BBBE33A}|Domain\\Domain.csproj|c:\\users\\yousef_zydan\\source\\repos\\courses_system\\domain\\shared\\error.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F394FC7-69C3-4FF3-8C56-9DAD0BBBE33A}|Domain\\Domain.csproj|solutionrelative:domain\\shared\\error.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F394FC7-69C3-4FF3-8C56-9DAD0BBBE33A}|Domain\\Domain.csproj|c:\\users\\yousef_zydan\\source\\repos\\courses_system\\domain\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F394FC7-69C3-4FF3-8C56-9DAD0BBBE33A}|Domain\\Domain.csproj|solutionrelative:domain\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1347D14-F274-4A99-8B53-75128903B220}|Infrastructure\\Infrastructure.csproj|c:\\users\\yousef_zydan\\source\\repos\\courses_system\\infrastructure\\configurations\\enrolementcon\\enrolmentcon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D1347D14-F274-4A99-8B53-75128903B220}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\configurations\\enrolementcon\\enrolmentcon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F394FC7-69C3-4FF3-8C56-9DAD0BBBE33A}|Domain\\Domain.csproj|c:\\users\\yousef_zydan\\source\\repos\\courses_system\\domain\\premitives\\aditableentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F394FC7-69C3-4FF3-8C56-9DAD0BBBE33A}|Domain\\Domain.csproj|solutionrelative:domain\\premitives\\aditableentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F394FC7-69C3-4FF3-8C56-9DAD0BBBE33A}|Domain\\Domain.csproj|c:\\users\\yousef_zydan\\source\\repos\\courses_system\\domain\\premitives\\entity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F394FC7-69C3-4FF3-8C56-9DAD0BBBE33A}|Domain\\Domain.csproj|solutionrelative:domain\\premitives\\entity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1347D14-F274-4A99-8B53-75128903B220}|Infrastructure\\Infrastructure.csproj|c:\\users\\yousef_zydan\\source\\repos\\courses_system\\infrastructure\\infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{D1347D14-F274-4A99-8B53-75128903B220}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F394FC7-69C3-4FF3-8C56-9DAD0BBBE33A}|Domain\\Domain.csproj|c:\\users\\yousef_zydan\\source\\repos\\courses_system\\domain\\domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{5F394FC7-69C3-4FF3-8C56-9DAD0BBBE33A}|Domain\\Domain.csproj|solutionrelative:domain\\domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1347D14-F274-4A99-8B53-75128903B220}|Infrastructure\\Infrastructure.csproj|c:\\users\\yousef_zydan\\source\\repos\\courses_system\\infrastructure\\migrations\\20250806212043_initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D1347D14-F274-4A99-8B53-75128903B220}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\migrations\\20250806212043_initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1347D14-F274-4A99-8B53-75128903B220}|Infrastructure\\Infrastructure.csproj|c:\\users\\yousef_zydan\\source\\repos\\courses_system\\infrastructure\\migrations\\20250807114011_djd.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D1347D14-F274-4A99-8B53-75128903B220}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\migrations\\20250807114011_djd.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{a80febb4-e7e0-4147-b476-21aaf2453969}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "EnrollmentController.cs",
+              "DocumentMoniker": "C:\\Users\\Yousef_zydan\\source\\repos\\Courses_system\\Presentation\\Controllers\\Enrollement\\EnrollmentController.cs",
+              "RelativeDocumentMoniker": "Presentation\\Controllers\\Enrollement\\EnrollmentController.cs",
+              "ToolTip": "C:\\Users\\Yousef_zydan\\source\\repos\\Courses_system\\Presentation\\Controllers\\Enrollement\\EnrollmentController.cs",
+              "RelativeToolTip": "Presentation\\Controllers\\Enrollement\\EnrollmentController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-09T12:38:25.798Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "StudentController.cs",
+              "DocumentMoniker": "C:\\Users\\Yousef_zydan\\source\\repos\\Courses_system\\Presentation\\Controllers\\Student\\StudentController.cs",
+              "RelativeDocumentMoniker": "Presentation\\Controllers\\Student\\StudentController.cs",
+              "ToolTip": "C:\\Users\\Yousef_zydan\\source\\repos\\Courses_system\\Presentation\\Controllers\\Student\\StudentController.cs",
+              "RelativeToolTip": "Presentation\\Controllers\\Student\\StudentController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-09T12:38:21.342Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CourceController.cs",
+              "DocumentMoniker": "C:\\Users\\Yousef_zydan\\source\\repos\\Courses_system\\Presentation\\Controllers\\Cource\\CourceController.cs",
+              "RelativeDocumentMoniker": "Presentation\\Controllers\\Cource\\CourceController.cs",
+              "ToolTip": "C:\\Users\\Yousef_zydan\\source\\repos\\Courses_system\\Presentation\\Controllers\\Cource\\CourceController.cs",
+              "RelativeToolTip": "Presentation\\Controllers\\Cource\\CourceController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAADIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-09T12:38:15.214Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "StudentServices.cs",
+              "DocumentMoniker": "C:\\Users\\Yousef_zydan\\source\\repos\\Courses_system\\Infrastructure\\Services\\Student\\StudentServices.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Services\\Student\\StudentServices.cs",
+              "ToolTip": "C:\\Users\\Yousef_zydan\\source\\repos\\Courses_system\\Infrastructure\\Services\\Student\\StudentServices.cs",
+              "RelativeToolTip": "Infrastructure\\Services\\Student\\StudentServices.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-09T12:08:59.097Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\Yousef_zydan\\source\\repos\\Courses_system\\Presentation\\Controllers\\Auth\\AuthController.cs",
+              "RelativeDocumentMoniker": "Presentation\\Controllers\\Auth\\AuthController.cs",
+              "ToolTip": "C:\\Users\\Yousef_zydan\\source\\repos\\Courses_system\\Presentation\\Controllers\\Auth\\AuthController.cs",
+              "RelativeToolTip": "Presentation\\Controllers\\Auth\\AuthController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-08T12:04:21.194Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "HrSystemController.cs",
+              "DocumentMoniker": "C:\\Users\\Yousef_zydan\\source\\repos\\Courses_system\\Presentation\\Controllers\\Hr\\HrSystemController.cs",
+              "RelativeDocumentMoniker": "Presentation\\Controllers\\Hr\\HrSystemController.cs",
+              "ToolTip": "C:\\Users\\Yousef_zydan\\source\\repos\\Courses_system\\Presentation\\Controllers\\Hr\\HrSystemController.cs",
+              "RelativeToolTip": "Presentation\\Controllers\\Hr\\HrSystemController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-07T12:20:15.918Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "EnrollementServices.cs",
+              "DocumentMoniker": "C:\\Users\\Yousef_zydan\\source\\repos\\Courses_system\\Infrastructure\\Services\\Enrollement\\EnrollementServices.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Services\\Enrollement\\EnrollementServices.cs",
+              "ToolTip": "C:\\Users\\Yousef_zydan\\source\\repos\\Courses_system\\Infrastructure\\Services\\Enrollement\\EnrollementServices.cs",
+              "RelativeToolTip": "Infrastructure\\Services\\Enrollement\\EnrollementServices.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAwCAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-09T12:08:44.613Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "IEnrollementServices.cs",
+              "DocumentMoniker": "C:\\Users\\Yousef_zydan\\source\\repos\\Courses_system\\Application\\Common\\Interfaces\\IEnrollementServices.cs",
+              "RelativeDocumentMoniker": "Application\\Common\\Interfaces\\IEnrollementServices.cs",
+              "ToolTip": "C:\\Users\\Yousef_zydan\\source\\repos\\Courses_system\\Application\\Common\\Interfaces\\IEnrollementServices.cs",
+              "RelativeToolTip": "Application\\Common\\Interfaces\\IEnrollementServices.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAsAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-09T12:00:47.33Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "IStudentServices.cs",
+              "DocumentMoniker": "C:\\Users\\Yousef_zydan\\source\\repos\\Courses_system\\Application\\Common\\Interfaces\\IStudentServices.cs",
+              "RelativeDocumentMoniker": "Application\\Common\\Interfaces\\IStudentServices.cs",
+              "ToolTip": "C:\\Users\\Yousef_zydan\\source\\repos\\Courses_system\\Application\\Common\\Interfaces\\IStudentServices.cs",
+              "RelativeToolTip": "Application\\Common\\Interfaces\\IStudentServices.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAsAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-09T12:00:17.229Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CourceServices.cs",
+              "DocumentMoniker": "C:\\Users\\Yousef_zydan\\source\\repos\\Courses_system\\Infrastructure\\Services\\Course\\CourceServices.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Services\\Course\\CourceServices.cs",
+              "ToolTip": "C:\\Users\\Yousef_zydan\\source\\repos\\Courses_system\\Infrastructure\\Services\\Course\\CourceServices.cs",
+              "RelativeToolTip": "Infrastructure\\Services\\Course\\CourceServices.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAAwBoAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-09T12:08:28.716Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Yousef_zydan\\source\\repos\\Courses_system\\Infrastructure\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\Yousef_zydan\\source\\repos\\Courses_system\\Infrastructure\\ApplicationDbContext.cs",
+              "RelativeToolTip": "Infrastructure\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-06T12:50:29.079Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Courses_system.csproj",
+              "DocumentMoniker": "C:\\Users\\Yousef_zydan\\source\\repos\\Courses_system\\Courses_system\\Courses_system.csproj",
+              "RelativeDocumentMoniker": "Courses_system\\Courses_system.csproj",
+              "ToolTip": "C:\\Users\\Yousef_zydan\\source\\repos\\Courses_system\\Courses_system\\Courses_system.csproj",
+              "RelativeToolTip": "Courses_system\\Courses_system.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-06T12:39:18.634Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "HrsystemServices.cs",
+              "DocumentMoniker": "C:\\Users\\Yousef_zydan\\source\\repos\\Courses_system\\Infrastructure\\Services\\HrSystem\\HrsystemServices.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Services\\HrSystem\\HrsystemServices.cs",
+              "ToolTip": "C:\\Users\\Yousef_zydan\\source\\repos\\Courses_system\\Infrastructure\\Services\\HrSystem\\HrsystemServices.cs",
+              "RelativeToolTip": "Infrastructure\\Services\\HrSystem\\HrsystemServices.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAAwE4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-07T13:24:56.224Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ICourceServices.cs",
+              "DocumentMoniker": "C:\\Users\\Yousef_zydan\\source\\repos\\Courses_system\\Application\\Common\\Interfaces\\ICourceServices.cs",
+              "RelativeDocumentMoniker": "Application\\Common\\Interfaces\\ICourceServices.cs",
+              "ToolTip": "C:\\Users\\Yousef_zydan\\source\\repos\\Courses_system\\Application\\Common\\Interfaces\\ICourceServices.cs",
+              "RelativeToolTip": "Application\\Common\\Interfaces\\ICourceServices.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAgAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-09T12:01:42.965Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "IHrsystemServices.cs",
+              "DocumentMoniker": "C:\\Users\\Yousef_zydan\\source\\repos\\Courses_system\\Application\\Common\\Interfaces\\IHrsystemServices.cs",
+              "RelativeDocumentMoniker": "Application\\Common\\Interfaces\\IHrsystemServices.cs",
+              "ToolTip": "C:\\Users\\Yousef_zydan\\source\\repos\\Courses_system\\Application\\Common\\Interfaces\\IHrsystemServices.cs",
+              "RelativeToolTip": "Application\\Common\\Interfaces\\IHrsystemServices.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-07T13:20:36.456Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ICurrentUserService.cs",
+              "DocumentMoniker": "C:\\Users\\Yousef_zydan\\source\\repos\\Courses_system\\Application\\Common\\Interfaces\\ICurrentUserService.cs",
+              "RelativeDocumentMoniker": "Application\\Common\\Interfaces\\ICurrentUserService.cs",
+              "ToolTip": "C:\\Users\\Yousef_zydan\\source\\repos\\Courses_system\\Application\\Common\\Interfaces\\ICurrentUserService.cs",
+              "RelativeToolTip": "Application\\Common\\Interfaces\\ICurrentUserService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-06T18:43:17.307Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "UpdateEnrollementDto.cs",
+              "DocumentMoniker": "C:\\Users\\Yousef_zydan\\source\\repos\\Courses_system\\Application\\Enrollement\\Command\\Update\\UpdateEnrollementDto.cs",
+              "RelativeDocumentMoniker": "Application\\Enrollement\\Command\\Update\\UpdateEnrollementDto.cs",
+              "ToolTip": "C:\\Users\\Yousef_zydan\\source\\repos\\Courses_system\\Application\\Enrollement\\Command\\Update\\UpdateEnrollementDto.cs",
+              "RelativeToolTip": "Application\\Enrollement\\Command\\Update\\UpdateEnrollementDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-09T10:49:25.881Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "UpdateEnrollementDtoHandler.cs",
+              "DocumentMoniker": "C:\\Users\\Yousef_zydan\\source\\repos\\Courses_system\\Application\\Enrollement\\Command\\Update\\UpdateEnrollementDtoHandler.cs",
+              "RelativeDocumentMoniker": "Application\\Enrollement\\Command\\Update\\UpdateEnrollementDtoHandler.cs",
+              "ToolTip": "C:\\Users\\Yousef_zydan\\source\\repos\\Courses_system\\Application\\Enrollement\\Command\\Update\\UpdateEnrollementDtoHandler.cs",
+              "RelativeToolTip": "Application\\Enrollement\\Command\\Update\\UpdateEnrollementDtoHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-09T10:50:06.172Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "CreateCourseDtoHandler.cs",
+              "DocumentMoniker": "C:\\Users\\Yousef_zydan\\source\\repos\\Courses_system\\Application\\Course\\Command\\Create\\CreateCourseDtoHandler.cs",
+              "RelativeDocumentMoniker": "Application\\Course\\Command\\Create\\CreateCourseDtoHandler.cs",
+              "ToolTip": "C:\\Users\\Yousef_zydan\\source\\repos\\Courses_system\\Application\\Course\\Command\\Create\\CreateCourseDtoHandler.cs",
+              "RelativeToolTip": "Application\\Course\\Command\\Create\\CreateCourseDtoHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-09T09:43:05.87Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "CreateStudentDto.cs",
+              "DocumentMoniker": "C:\\Users\\Yousef_zydan\\source\\repos\\Courses_system\\Application\\Student\\Command\\Create\\CreateStudentDto.cs",
+              "RelativeDocumentMoniker": "Application\\Student\\Command\\Create\\CreateStudentDto.cs",
+              "ToolTip": "C:\\Users\\Yousef_zydan\\source\\repos\\Courses_system\\Application\\Student\\Command\\Create\\CreateStudentDto.cs",
+              "RelativeToolTip": "Application\\Student\\Command\\Create\\CreateStudentDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-09T10:41:04.055Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "CreateStudentDtoHandler.cs",
+              "DocumentMoniker": "C:\\Users\\Yousef_zydan\\source\\repos\\Courses_system\\Application\\Student\\Command\\Create\\CreateStudentDtoHandler.cs",
+              "RelativeDocumentMoniker": "Application\\Student\\Command\\Create\\CreateStudentDtoHandler.cs",
+              "ToolTip": "C:\\Users\\Yousef_zydan\\source\\repos\\Courses_system\\Application\\Student\\Command\\Create\\CreateStudentDtoHandler.cs",
+              "RelativeToolTip": "Application\\Student\\Command\\Create\\CreateStudentDtoHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-09T10:41:18.927Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "GetAllEnrollementsHandler.cs",
+              "DocumentMoniker": "C:\\Users\\Yousef_zydan\\source\\repos\\Courses_system\\Application\\Enrollement\\Query\\Read\\GetAllEnrollementsHandler.cs",
+              "RelativeDocumentMoniker": "Application\\Enrollement\\Query\\Read\\GetAllEnrollementsHandler.cs",
+              "ToolTip": "C:\\Users\\Yousef_zydan\\source\\repos\\Courses_system\\Application\\Enrollement\\Query\\Read\\GetAllEnrollementsHandler.cs",
+              "RelativeToolTip": "Application\\Enrollement\\Query\\Read\\GetAllEnrollementsHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-09T10:50:58.181Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "GetAllEnrollements.cs",
+              "DocumentMoniker": "C:\\Users\\Yousef_zydan\\source\\repos\\Courses_system\\Application\\Enrollement\\Query\\Read\\GetAllEnrollements.cs",
+              "RelativeDocumentMoniker": "Application\\Enrollement\\Query\\Read\\GetAllEnrollements.cs",
+              "ToolTip": "C:\\Users\\Yousef_zydan\\source\\repos\\Courses_system\\Application\\Enrollement\\Query\\Read\\GetAllEnrollements.cs",
+              "RelativeToolTip": "Application\\Enrollement\\Query\\Read\\GetAllEnrollements.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-09T10:50:44.341Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "EnrollementDto.cs",
+              "DocumentMoniker": "C:\\Users\\Yousef_zydan\\source\\repos\\Courses_system\\Application\\Enrollement\\Query\\Read\\EnrollementDto.cs",
+              "RelativeDocumentMoniker": "Application\\Enrollement\\Query\\Read\\EnrollementDto.cs",
+              "ToolTip": "C:\\Users\\Yousef_zydan\\source\\repos\\Courses_system\\Application\\Enrollement\\Query\\Read\\EnrollementDto.cs",
+              "RelativeToolTip": "Application\\Enrollement\\Query\\Read\\EnrollementDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-09T10:50:30.103Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "CreateEnrollementDto.cs",
+              "DocumentMoniker": "C:\\Users\\Yousef_zydan\\source\\repos\\Courses_system\\Application\\Enrollement\\Command\\Create\\CreateEnrollementDto.cs",
+              "RelativeDocumentMoniker": "Application\\Enrollement\\Command\\Create\\CreateEnrollementDto.cs",
+              "ToolTip": "C:\\Users\\Yousef_zydan\\source\\repos\\Courses_system\\Application\\Enrollement\\Command\\Create\\CreateEnrollementDto.cs",
+              "RelativeToolTip": "Application\\Enrollement\\Command\\Create\\CreateEnrollementDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-09T10:48:09.283Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "DeleteEnrollementHandler.cs",
+              "DocumentMoniker": "C:\\Users\\Yousef_zydan\\source\\repos\\Courses_system\\Application\\Enrollement\\Command\\Delete\\DeleteEnrollementHandler.cs",
+              "RelativeDocumentMoniker": "Application\\Enrollement\\Command\\Delete\\DeleteEnrollementHandler.cs",
+              "ToolTip": "C:\\Users\\Yousef_zydan\\source\\repos\\Courses_system\\Application\\Enrollement\\Command\\Delete\\DeleteEnrollementHandler.cs",
+              "RelativeToolTip": "Application\\Enrollement\\Command\\Delete\\DeleteEnrollementHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-09T10:48:59.422Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "DeleteEnrollement.cs",
+              "DocumentMoniker": "C:\\Users\\Yousef_zydan\\source\\repos\\Courses_system\\Application\\Enrollement\\Command\\Delete\\DeleteEnrollement.cs",
+              "RelativeDocumentMoniker": "Application\\Enrollement\\Command\\Delete\\DeleteEnrollement.cs",
+              "ToolTip": "C:\\Users\\Yousef_zydan\\source\\repos\\Courses_system\\Application\\Enrollement\\Command\\Delete\\DeleteEnrollement.cs",
+              "RelativeToolTip": "Application\\Enrollement\\Command\\Delete\\DeleteEnrollement.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-09T10:48:43.203Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "CreateEnrollementDtoHandler.cs",
+              "DocumentMoniker": "C:\\Users\\Yousef_zydan\\source\\repos\\Courses_system\\Application\\Enrollement\\Command\\Create\\CreateEnrollementDtoHandler.cs",
+              "RelativeDocumentMoniker": "Application\\Enrollement\\Command\\Create\\CreateEnrollementDtoHandler.cs",
+              "ToolTip": "C:\\Users\\Yousef_zydan\\source\\repos\\Courses_system\\Application\\Enrollement\\Command\\Create\\CreateEnrollementDtoHandler.cs",
+              "RelativeToolTip": "Application\\Enrollement\\Command\\Create\\CreateEnrollementDtoHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-09T10:48:25.219Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Enrollment.cs",
+              "DocumentMoniker": "C:\\Users\\Yousef_zydan\\source\\repos\\Courses_system\\Domain\\Entities\\Enrollment.cs",
+              "RelativeDocumentMoniker": "Domain\\Entities\\Enrollment.cs",
+              "ToolTip": "C:\\Users\\Yousef_zydan\\source\\repos\\Courses_system\\Domain\\Entities\\Enrollment.cs",
+              "RelativeToolTip": "Domain\\Entities\\Enrollment.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAQwBwAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-06T13:20:47.019Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "GetAllStudentsHandler.cs",
+              "DocumentMoniker": "C:\\Users\\Yousef_zydan\\source\\repos\\Courses_system\\Application\\Student\\Query\\Get\\GetAllStudentsHandler.cs",
+              "RelativeDocumentMoniker": "Application\\Student\\Query\\Get\\GetAllStudentsHandler.cs",
+              "ToolTip": "C:\\Users\\Yousef_zydan\\source\\repos\\Courses_system\\Application\\Student\\Query\\Get\\GetAllStudentsHandler.cs",
+              "RelativeToolTip": "Application\\Student\\Query\\Get\\GetAllStudentsHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-09T10:44:51.866Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "GetAllStudents.cs",
+              "DocumentMoniker": "C:\\Users\\Yousef_zydan\\source\\repos\\Courses_system\\Application\\Student\\Query\\Get\\GetAllStudents.cs",
+              "RelativeDocumentMoniker": "Application\\Student\\Query\\Get\\GetAllStudents.cs",
+              "ToolTip": "C:\\Users\\Yousef_zydan\\source\\repos\\Courses_system\\Application\\Student\\Query\\Get\\GetAllStudents.cs",
+              "RelativeToolTip": "Application\\Student\\Query\\Get\\GetAllStudents.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-09T10:44:24.563Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "StudentDto.cs",
+              "DocumentMoniker": "C:\\Users\\Yousef_zydan\\source\\repos\\Courses_system\\Application\\Student\\Query\\Get\\StudentDto.cs",
+              "RelativeDocumentMoniker": "Application\\Student\\Query\\Get\\StudentDto.cs",
+              "ToolTip": "C:\\Users\\Yousef_zydan\\source\\repos\\Courses_system\\Application\\Student\\Query\\Get\\StudentDto.cs",
+              "RelativeToolTip": "Application\\Student\\Query\\Get\\StudentDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-09T10:43:54.619Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "UpdateStudentDto.cs",
+              "DocumentMoniker": "C:\\Users\\Yousef_zydan\\source\\repos\\Courses_system\\Application\\Student\\Command\\Update\\UpdateStudentDto.cs",
+              "RelativeDocumentMoniker": "Application\\Student\\Command\\Update\\UpdateStudentDto.cs",
+              "ToolTip": "C:\\Users\\Yousef_zydan\\source\\repos\\Courses_system\\Application\\Student\\Command\\Update\\UpdateStudentDto.cs",
+              "RelativeToolTip": "Application\\Student\\Command\\Update\\UpdateStudentDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-09T10:41:43.449Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "UpdateStudentDtoHandler.cs",
+              "DocumentMoniker": "C:\\Users\\Yousef_zydan\\source\\repos\\Courses_system\\Application\\Student\\Command\\Update\\UpdateStudentDtoHandler.cs",
+              "RelativeDocumentMoniker": "Application\\Student\\Command\\Update\\UpdateStudentDtoHandler.cs",
+              "ToolTip": "C:\\Users\\Yousef_zydan\\source\\repos\\Courses_system\\Application\\Student\\Command\\Update\\UpdateStudentDtoHandler.cs",
+              "RelativeToolTip": "Application\\Student\\Command\\Update\\UpdateStudentDtoHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-09T10:42:00.152Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "DeleteStudentHandler.cs",
+              "DocumentMoniker": "C:\\Users\\Yousef_zydan\\source\\repos\\Courses_system\\Application\\Student\\Command\\Delete\\DeleteStudentHandler.cs",
+              "RelativeDocumentMoniker": "Application\\Student\\Command\\Delete\\DeleteStudentHandler.cs",
+              "ToolTip": "C:\\Users\\Yousef_zydan\\source\\repos\\Courses_system\\Application\\Student\\Command\\Delete\\DeleteStudentHandler.cs",
+              "RelativeToolTip": "Application\\Student\\Command\\Delete\\DeleteStudentHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-09T10:43:20.162Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "DeleteStudent.cs",
+              "DocumentMoniker": "C:\\Users\\Yousef_zydan\\source\\repos\\Courses_system\\Application\\Student\\Command\\Delete\\DeleteStudent.cs",
+              "RelativeDocumentMoniker": "Application\\Student\\Command\\Delete\\DeleteStudent.cs",
+              "ToolTip": "C:\\Users\\Yousef_zydan\\source\\repos\\Courses_system\\Application\\Student\\Command\\Delete\\DeleteStudent.cs",
+              "RelativeToolTip": "Application\\Student\\Command\\Delete\\DeleteStudent.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-09T10:43:02.762Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "Student.cs",
+              "DocumentMoniker": "C:\\Users\\Yousef_zydan\\source\\repos\\Courses_system\\Domain\\Entities\\Student.cs",
+              "RelativeDocumentMoniker": "Domain\\Entities\\Student.cs",
+              "ToolTip": "C:\\Users\\Yousef_zydan\\source\\repos\\Courses_system\\Domain\\Entities\\Student.cs",
+              "RelativeToolTip": "Domain\\Entities\\Student.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-06T13:15:58.974Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "CourceDto.cs",
+              "DocumentMoniker": "C:\\Users\\Yousef_zydan\\source\\repos\\Courses_system\\Application\\Course\\Query\\Get\\CourceDto.cs",
+              "RelativeDocumentMoniker": "Application\\Course\\Query\\Get\\CourceDto.cs",
+              "ToolTip": "C:\\Users\\Yousef_zydan\\source\\repos\\Courses_system\\Application\\Course\\Query\\Get\\CourceDto.cs",
+              "RelativeToolTip": "Application\\Course\\Query\\Get\\CourceDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-09T09:45:16.049Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "GetAllCources.cs",
+              "DocumentMoniker": "C:\\Users\\Yousef_zydan\\source\\repos\\Courses_system\\Application\\Course\\Query\\Get\\GetAllCources.cs",
+              "RelativeDocumentMoniker": "Application\\Course\\Query\\Get\\GetAllCources.cs",
+              "ToolTip": "C:\\Users\\Yousef_zydan\\source\\repos\\Courses_system\\Application\\Course\\Query\\Get\\GetAllCources.cs",
+              "RelativeToolTip": "Application\\Course\\Query\\Get\\GetAllCources.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-09T09:45:29.573Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "GetAllCourcesHandler.cs",
+              "DocumentMoniker": "C:\\Users\\Yousef_zydan\\source\\repos\\Courses_system\\Application\\Course\\Query\\Get\\GetAllCourcesHandler.cs",
+              "RelativeDocumentMoniker": "Application\\Course\\Query\\Get\\GetAllCourcesHandler.cs",
+              "ToolTip": "C:\\Users\\Yousef_zydan\\source\\repos\\Courses_system\\Application\\Course\\Query\\Get\\GetAllCourcesHandler.cs",
+              "RelativeToolTip": "Application\\Course\\Query\\Get\\GetAllCourcesHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-09T09:45:54.587Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "UpdateCourceDtoHandler.cs",
+              "DocumentMoniker": "C:\\Users\\Yousef_zydan\\source\\repos\\Courses_system\\Application\\Course\\Command\\Update\\UpdateCourceDtoHandler.cs",
+              "RelativeDocumentMoniker": "Application\\Course\\Command\\Update\\UpdateCourceDtoHandler.cs",
+              "ToolTip": "C:\\Users\\Yousef_zydan\\source\\repos\\Courses_system\\Application\\Course\\Command\\Update\\UpdateCourceDtoHandler.cs",
+              "RelativeToolTip": "Application\\Course\\Command\\Update\\UpdateCourceDtoHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-09T09:44:08.389Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "UpdateCourceDto.cs",
+              "DocumentMoniker": "C:\\Users\\Yousef_zydan\\source\\repos\\Courses_system\\Application\\Course\\Command\\Update\\UpdateCourceDto.cs",
+              "RelativeDocumentMoniker": "Application\\Course\\Command\\Update\\UpdateCourceDto.cs",
+              "ToolTip": "C:\\Users\\Yousef_zydan\\source\\repos\\Courses_system\\Application\\Course\\Command\\Update\\UpdateCourceDto.cs",
+              "RelativeToolTip": "Application\\Course\\Command\\Update\\UpdateCourceDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-09T09:43:57.206Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "DeleteCourceHandler.cs",
+              "DocumentMoniker": "C:\\Users\\Yousef_zydan\\source\\repos\\Courses_system\\Application\\Course\\Command\\Delete\\DeleteCourceHandler.cs",
+              "RelativeDocumentMoniker": "Application\\Course\\Command\\Delete\\DeleteCourceHandler.cs",
+              "ToolTip": "C:\\Users\\Yousef_zydan\\source\\repos\\Courses_system\\Application\\Course\\Command\\Delete\\DeleteCourceHandler.cs",
+              "RelativeToolTip": "Application\\Course\\Command\\Delete\\DeleteCourceHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAABSAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-09T09:44:51.819Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "DeleteCource.cs",
+              "DocumentMoniker": "C:\\Users\\Yousef_zydan\\source\\repos\\Courses_system\\Application\\Course\\Command\\Delete\\DeleteCource.cs",
+              "RelativeDocumentMoniker": "Application\\Course\\Command\\Delete\\DeleteCource.cs",
+              "ToolTip": "C:\\Users\\Yousef_zydan\\source\\repos\\Courses_system\\Application\\Course\\Command\\Delete\\DeleteCource.cs",
+              "RelativeToolTip": "Application\\Course\\Command\\Delete\\DeleteCource.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-09T09:44:37.782Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "CreateCourseDto.cs",
+              "DocumentMoniker": "C:\\Users\\Yousef_zydan\\source\\repos\\Courses_system\\Application\\Course\\Command\\Create\\CreateCourseDto.cs",
+              "RelativeDocumentMoniker": "Application\\Course\\Command\\Create\\CreateCourseDto.cs",
+              "ToolTip": "C:\\Users\\Yousef_zydan\\source\\repos\\Courses_system\\Application\\Course\\Command\\Create\\CreateCourseDto.cs",
+              "RelativeToolTip": "Application\\Course\\Command\\Create\\CreateCourseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-09T09:42:25.803Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "Application.csproj",
+              "DocumentMoniker": "C:\\Users\\Yousef_zydan\\source\\repos\\Courses_system\\Application\\Application.csproj",
+              "RelativeDocumentMoniker": "Application\\Application.csproj",
+              "ToolTip": "C:\\Users\\Yousef_zydan\\source\\repos\\Courses_system\\Application\\Application.csproj",
+              "RelativeToolTip": "Application\\Application.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-06T12:54:24.465Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "Course.cs",
+              "DocumentMoniker": "C:\\Users\\Yousef_zydan\\source\\repos\\Courses_system\\Domain\\Entities\\Course.cs",
+              "RelativeDocumentMoniker": "Domain\\Entities\\Course.cs",
+              "ToolTip": "C:\\Users\\Yousef_zydan\\source\\repos\\Courses_system\\Domain\\Entities\\Course.cs",
+              "RelativeToolTip": "Domain\\Entities\\Course.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-06T13:16:10.997Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "MappingProf.cs",
+              "DocumentMoniker": "C:\\Users\\Yousef_zydan\\source\\repos\\Courses_system\\Application\\Mapping\\MappingProf.cs",
+              "RelativeDocumentMoniker": "Application\\Mapping\\MappingProf.cs",
+              "ToolTip": "C:\\Users\\Yousef_zydan\\source\\repos\\Courses_system\\Application\\Mapping\\MappingProf.cs",
+              "RelativeToolTip": "Application\\Mapping\\MappingProf.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-07T13:37:03.349Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "Hr.cs",
+              "DocumentMoniker": "C:\\Users\\Yousef_zydan\\source\\repos\\Courses_system\\Domain\\Entities\\Hr.cs",
+              "RelativeDocumentMoniker": "Domain\\Entities\\Hr.cs",
+              "ToolTip": "C:\\Users\\Yousef_zydan\\source\\repos\\Courses_system\\Domain\\Entities\\Hr.cs",
+              "RelativeToolTip": "Domain\\Entities\\Hr.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-07T10:59:25.235Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "Auth.cs",
+              "DocumentMoniker": "C:\\Users\\Yousef_zydan\\source\\repos\\Courses_system\\Infrastructure\\Services\\Auth.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Services\\Auth.cs",
+              "ToolTip": "C:\\Users\\Yousef_zydan\\source\\repos\\Courses_system\\Infrastructure\\Services\\Auth.cs",
+              "RelativeToolTip": "Infrastructure\\Services\\Auth.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-07T10:49:47.302Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "CreateHrDtoHandler.cs",
+              "DocumentMoniker": "C:\\Users\\Yousef_zydan\\source\\repos\\Courses_system\\Application\\HrSystem\\Command\\Create\\CreateHrDtoHandler.cs",
+              "RelativeDocumentMoniker": "Application\\HrSystem\\Command\\Create\\CreateHrDtoHandler.cs",
+              "ToolTip": "C:\\Users\\Yousef_zydan\\source\\repos\\Courses_system\\Application\\HrSystem\\Command\\Create\\CreateHrDtoHandler.cs",
+              "RelativeToolTip": "Application\\HrSystem\\Command\\Create\\CreateHrDtoHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-07T13:07:05.129Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "DeleteFromHrSystem.cs",
+              "DocumentMoniker": "C:\\Users\\Yousef_zydan\\source\\repos\\Courses_system\\Application\\HrSystem\\Command\\Delete\\DeleteFromHrSystem.cs",
+              "RelativeDocumentMoniker": "Application\\HrSystem\\Command\\Delete\\DeleteFromHrSystem.cs",
+              "ToolTip": "C:\\Users\\Yousef_zydan\\source\\repos\\Courses_system\\Application\\HrSystem\\Command\\Delete\\DeleteFromHrSystem.cs",
+              "RelativeToolTip": "Application\\HrSystem\\Command\\Delete\\DeleteFromHrSystem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwBEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-08T07:45:00.005Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "DeleteFromHrSystemHandler.cs",
+              "DocumentMoniker": "C:\\Users\\Yousef_zydan\\source\\repos\\Courses_system\\Application\\HrSystem\\Command\\Delete\\DeleteFromHrSystemHandler.cs",
+              "RelativeDocumentMoniker": "Application\\HrSystem\\Command\\Delete\\DeleteFromHrSystemHandler.cs",
+              "ToolTip": "C:\\Users\\Yousef_zydan\\source\\repos\\Courses_system\\Application\\HrSystem\\Command\\Delete\\DeleteFromHrSystemHandler.cs",
+              "RelativeToolTip": "Application\\HrSystem\\Command\\Delete\\DeleteFromHrSystemHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-08T07:47:23.549Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "Jwt.cs",
+              "DocumentMoniker": "C:\\Users\\Yousef_zydan\\source\\repos\\Courses_system\\Infrastructure\\Services\\Jwt.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Services\\Jwt.cs",
+              "ToolTip": "C:\\Users\\Yousef_zydan\\source\\repos\\Courses_system\\Infrastructure\\Services\\Jwt.cs",
+              "RelativeToolTip": "Infrastructure\\Services\\Jwt.cs",
+              "ViewState": "AgIAADUAAAAAAAAAAAAiwEgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-08T11:41:24.148Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "RegisterByHrCommand.cs",
+              "DocumentMoniker": "C:\\Users\\Yousef_zydan\\source\\repos\\Courses_system\\Application\\Auth\\Command\\RegisterByHrCommand.cs",
+              "RelativeDocumentMoniker": "Application\\Auth\\Command\\RegisterByHrCommand.cs",
+              "ToolTip": "C:\\Users\\Yousef_zydan\\source\\repos\\Courses_system\\Application\\Auth\\Command\\RegisterByHrCommand.cs",
+              "RelativeToolTip": "Application\\Auth\\Command\\RegisterByHrCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAcAAABLAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-08T09:56:42.795Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "LoginQuery.cs",
+              "DocumentMoniker": "C:\\Users\\Yousef_zydan\\source\\repos\\Courses_system\\Application\\Auth\\Query\\LoginQuery.cs",
+              "RelativeDocumentMoniker": "Application\\Auth\\Query\\LoginQuery.cs",
+              "ToolTip": "C:\\Users\\Yousef_zydan\\source\\repos\\Courses_system\\Application\\Auth\\Query\\LoginQuery.cs",
+              "RelativeToolTip": "Application\\Auth\\Query\\LoginQuery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-08T11:28:24.159Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Yousef_zydan\\source\\repos\\Courses_system\\Courses_system\\appsettings.json",
+              "RelativeDocumentMoniker": "Courses_system\\appsettings.json",
+              "ToolTip": "C:\\Users\\Yousef_zydan\\source\\repos\\Courses_system\\Courses_system\\appsettings.json",
+              "RelativeToolTip": "Courses_system\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-06T12:31:23.211Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Yousef_zydan\\source\\repos\\Courses_system\\Courses_system\\Program.cs",
+              "RelativeDocumentMoniker": "Courses_system\\Program.cs",
+              "ToolTip": "C:\\Users\\Yousef_zydan\\source\\repos\\Courses_system\\Courses_system\\Program.cs",
+              "RelativeToolTip": "Courses_system\\Program.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAAAEYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-06T12:48:47.884Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "IJwt.cs",
+              "DocumentMoniker": "C:\\Users\\Yousef_zydan\\source\\repos\\Courses_system\\Application\\Common\\Interfaces\\IJwt.cs",
+              "RelativeDocumentMoniker": "Application\\Common\\Interfaces\\IJwt.cs",
+              "ToolTip": "C:\\Users\\Yousef_zydan\\source\\repos\\Courses_system\\Application\\Common\\Interfaces\\IJwt.cs",
+              "RelativeToolTip": "Application\\Common\\Interfaces\\IJwt.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-08T11:39:35.358Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "IAuth.cs",
+              "DocumentMoniker": "C:\\Users\\Yousef_zydan\\source\\repos\\Courses_system\\Application\\Common\\Interfaces\\IAuth.cs",
+              "RelativeDocumentMoniker": "Application\\Common\\Interfaces\\IAuth.cs",
+              "ToolTip": "C:\\Users\\Yousef_zydan\\source\\repos\\Courses_system\\Application\\Common\\Interfaces\\IAuth.cs",
+              "RelativeToolTip": "Application\\Common\\Interfaces\\IAuth.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAgAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-07T10:48:27.458Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "RegisterByHrCommandHandler.cs",
+              "DocumentMoniker": "C:\\Users\\Yousef_zydan\\source\\repos\\Courses_system\\Application\\Auth\\Command\\RegisterByHrCommandHandler.cs",
+              "RelativeDocumentMoniker": "Application\\Auth\\Command\\RegisterByHrCommandHandler.cs",
+              "ToolTip": "C:\\Users\\Yousef_zydan\\source\\repos\\Courses_system\\Application\\Auth\\Command\\RegisterByHrCommandHandler.cs",
+              "RelativeToolTip": "Application\\Auth\\Command\\RegisterByHrCommandHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-08T12:17:21.413Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "LoginQueryHandler.cs",
+              "DocumentMoniker": "C:\\Users\\Yousef_zydan\\source\\repos\\Courses_system\\Application\\Auth\\Query\\LoginQueryHandler.cs",
+              "RelativeDocumentMoniker": "Application\\Auth\\Query\\LoginQueryHandler.cs",
+              "ToolTip": "C:\\Users\\Yousef_zydan\\source\\repos\\Courses_system\\Application\\Auth\\Query\\LoginQueryHandler.cs",
+              "RelativeToolTip": "Application\\Auth\\Query\\LoginQueryHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-08T12:20:15.013Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "CreateHrDto.cs",
+              "DocumentMoniker": "C:\\Users\\Yousef_zydan\\source\\repos\\Courses_system\\Application\\HrSystem\\Command\\Create\\CreateHrDto.cs",
+              "RelativeDocumentMoniker": "Application\\HrSystem\\Command\\Create\\CreateHrDto.cs",
+              "ToolTip": "C:\\Users\\Yousef_zydan\\source\\repos\\Courses_system\\Application\\HrSystem\\Command\\Create\\CreateHrDto.cs",
+              "RelativeToolTip": "Application\\HrSystem\\Command\\Create\\CreateHrDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAkAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-07T13:04:14.509Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 64,
+              "Title": "GetAllHrQueryHandler.cs",
+              "DocumentMoniker": "C:\\Users\\Yousef_zydan\\source\\repos\\Courses_system\\Application\\HrSystem\\Query\\Read\\GetAllHrQueryHandler.cs",
+              "RelativeDocumentMoniker": "Application\\HrSystem\\Query\\Read\\GetAllHrQueryHandler.cs",
+              "ToolTip": "C:\\Users\\Yousef_zydan\\source\\repos\\Courses_system\\Application\\HrSystem\\Query\\Read\\GetAllHrQueryHandler.cs",
+              "RelativeToolTip": "Application\\HrSystem\\Query\\Read\\GetAllHrQueryHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-08T07:53:13.199Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "EditHrDto.cs",
+              "DocumentMoniker": "C:\\Users\\Yousef_zydan\\source\\repos\\Courses_system\\Application\\HrSystem\\Command\\Update\\EditHrDto.cs",
+              "RelativeDocumentMoniker": "Application\\HrSystem\\Command\\Update\\EditHrDto.cs",
+              "ToolTip": "C:\\Users\\Yousef_zydan\\source\\repos\\Courses_system\\Application\\HrSystem\\Command\\Update\\EditHrDto.cs",
+              "RelativeToolTip": "Application\\HrSystem\\Command\\Update\\EditHrDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-08T07:59:40.094Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 65,
+              "Title": "GetAllHrQuery.cs",
+              "DocumentMoniker": "C:\\Users\\Yousef_zydan\\source\\repos\\Courses_system\\Application\\HrSystem\\Query\\Read\\GetAllHrQuery.cs",
+              "RelativeDocumentMoniker": "Application\\HrSystem\\Query\\Read\\GetAllHrQuery.cs",
+              "ToolTip": "C:\\Users\\Yousef_zydan\\source\\repos\\Courses_system\\Application\\HrSystem\\Query\\Read\\GetAllHrQuery.cs",
+              "RelativeToolTip": "Application\\HrSystem\\Query\\Read\\GetAllHrQuery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-08T08:17:04.003Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 67,
+              "Title": "HrDto.cs",
+              "DocumentMoniker": "C:\\Users\\Yousef_zydan\\source\\repos\\Courses_system\\Application\\HrSystem\\Query\\Read\\HrDto.cs",
+              "RelativeDocumentMoniker": "Application\\HrSystem\\Query\\Read\\HrDto.cs",
+              "ToolTip": "C:\\Users\\Yousef_zydan\\source\\repos\\Courses_system\\Application\\HrSystem\\Query\\Read\\HrDto.cs",
+              "RelativeToolTip": "Application\\HrSystem\\Query\\Read\\HrDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-08T07:51:08.288Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 66,
+              "Title": "EditHrDtoHandler.cs",
+              "DocumentMoniker": "C:\\Users\\Yousef_zydan\\source\\repos\\Courses_system\\Application\\HrSystem\\Command\\Update\\EditHrDtoHandler.cs",
+              "RelativeDocumentMoniker": "Application\\HrSystem\\Command\\Update\\EditHrDtoHandler.cs",
+              "ToolTip": "C:\\Users\\Yousef_zydan\\source\\repos\\Courses_system\\Application\\HrSystem\\Command\\Update\\EditHrDtoHandler.cs",
+              "RelativeToolTip": "Application\\HrSystem\\Command\\Update\\EditHrDtoHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-08T08:00:31.008Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 68,
+              "Title": "IQuery.cs",
+              "DocumentMoniker": "C:\\Users\\Yousef_zydan\\source\\repos\\Courses_system\\Application\\Messages\\IQuery.cs",
+              "RelativeDocumentMoniker": "Application\\Messages\\IQuery.cs",
+              "ToolTip": "C:\\Users\\Yousef_zydan\\source\\repos\\Courses_system\\Application\\Messages\\IQuery.cs",
+              "RelativeToolTip": "Application\\Messages\\IQuery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-07T10:02:38.611Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 69,
+              "Title": "IQueryHandler.cs",
+              "DocumentMoniker": "C:\\Users\\Yousef_zydan\\source\\repos\\Courses_system\\Application\\Messages\\IQueryHandler.cs",
+              "RelativeDocumentMoniker": "Application\\Messages\\IQueryHandler.cs",
+              "ToolTip": "C:\\Users\\Yousef_zydan\\source\\repos\\Courses_system\\Application\\Messages\\IQueryHandler.cs",
+              "RelativeToolTip": "Application\\Messages\\IQueryHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-07T10:02:48.853Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 70,
+              "Title": "ICommandHandler.cs",
+              "DocumentMoniker": "C:\\Users\\Yousef_zydan\\source\\repos\\Courses_system\\Application\\Messages\\ICommandHandler.cs",
+              "RelativeDocumentMoniker": "Application\\Messages\\ICommandHandler.cs",
+              "ToolTip": "C:\\Users\\Yousef_zydan\\source\\repos\\Courses_system\\Application\\Messages\\ICommandHandler.cs",
+              "RelativeToolTip": "Application\\Messages\\ICommandHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-07T10:02:11.785Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 71,
+              "Title": "ICommand.cs",
+              "DocumentMoniker": "C:\\Users\\Yousef_zydan\\source\\repos\\Courses_system\\Application\\Messages\\ICommand.cs",
+              "RelativeDocumentMoniker": "Application\\Messages\\ICommand.cs",
+              "ToolTip": "C:\\Users\\Yousef_zydan\\source\\repos\\Courses_system\\Application\\Messages\\ICommand.cs",
+              "RelativeToolTip": "Application\\Messages\\ICommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-07T10:01:53.186Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 72,
+              "Title": "CurrentUserService.cs",
+              "DocumentMoniker": "C:\\Users\\Yousef_zydan\\source\\repos\\Courses_system\\Infrastructure\\Services\\CurrentUserService.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Services\\CurrentUserService.cs",
+              "ToolTip": "C:\\Users\\Yousef_zydan\\source\\repos\\Courses_system\\Infrastructure\\Services\\CurrentUserService.cs",
+              "RelativeToolTip": "Infrastructure\\Services\\CurrentUserService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-06T18:49:40.56Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 74,
+              "Title": "Presentation.csproj",
+              "DocumentMoniker": "C:\\Users\\Yousef_zydan\\source\\repos\\Courses_system\\Presentation\\Presentation.csproj",
+              "RelativeDocumentMoniker": "Presentation\\Presentation.csproj",
+              "ToolTip": "C:\\Users\\Yousef_zydan\\source\\repos\\Courses_system\\Presentation\\Presentation.csproj",
+              "RelativeToolTip": "Presentation\\Presentation.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-07T12:06:34.533Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 73,
+              "Title": "ApiController.cs",
+              "DocumentMoniker": "C:\\Users\\Yousef_zydan\\source\\repos\\Courses_system\\Presentation\\Controllers\\Base\\ApiController.cs",
+              "RelativeDocumentMoniker": "Presentation\\Controllers\\Base\\ApiController.cs",
+              "ToolTip": "C:\\Users\\Yousef_zydan\\source\\repos\\Courses_system\\Presentation\\Controllers\\Base\\ApiController.cs",
+              "RelativeToolTip": "Presentation\\Controllers\\Base\\ApiController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-07T12:14:29.277Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 76,
+              "Title": "Result.cs",
+              "DocumentMoniker": "C:\\Users\\Yousef_zydan\\source\\repos\\Courses_system\\Domain\\Shared\\Result.cs",
+              "RelativeDocumentMoniker": "Domain\\Shared\\Result.cs",
+              "ToolTip": "C:\\Users\\Yousef_zydan\\source\\repos\\Courses_system\\Domain\\Shared\\Result.cs",
+              "RelativeToolTip": "Domain\\Shared\\Result.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAcwCoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-07T12:51:27.392Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 75,
+              "Title": "ResultT.cs",
+              "DocumentMoniker": "C:\\Users\\Yousef_zydan\\source\\repos\\Courses_system\\Domain\\Shared\\ResultT.cs",
+              "RelativeDocumentMoniker": "Domain\\Shared\\ResultT.cs",
+              "ToolTip": "C:\\Users\\Yousef_zydan\\source\\repos\\Courses_system\\Domain\\Shared\\ResultT.cs",
+              "RelativeToolTip": "Domain\\Shared\\ResultT.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-07T12:51:28.623Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 77,
+              "Title": "Error.cs",
+              "DocumentMoniker": "C:\\Users\\Yousef_zydan\\source\\repos\\Courses_system\\Domain\\Shared\\Error.cs",
+              "RelativeDocumentMoniker": "Domain\\Shared\\Error.cs",
+              "ToolTip": "C:\\Users\\Yousef_zydan\\source\\repos\\Courses_system\\Domain\\Shared\\Error.cs",
+              "RelativeToolTip": "Domain\\Shared\\Error.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAxwCYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-07T12:51:24.898Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 85,
+              "Title": "20250807114011_djd.cs",
+              "DocumentMoniker": "C:\\Users\\Yousef_zydan\\source\\repos\\Courses_system\\Infrastructure\\Migrations\\20250807114011_djd.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Migrations\\20250807114011_djd.cs",
+              "ToolTip": "C:\\Users\\Yousef_zydan\\source\\repos\\Courses_system\\Infrastructure\\Migrations\\20250807114011_djd.cs",
+              "RelativeToolTip": "Infrastructure\\Migrations\\20250807114011_djd.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-07T11:40:12.019Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 78,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\Yousef_zydan\\source\\repos\\Courses_system\\Domain\\Entities\\User.cs",
+              "RelativeDocumentMoniker": "Domain\\Entities\\User.cs",
+              "ToolTip": "C:\\Users\\Yousef_zydan\\source\\repos\\Courses_system\\Domain\\Entities\\User.cs",
+              "RelativeToolTip": "Domain\\Entities\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwBQAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-06T12:57:24.168Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 81,
+              "Title": "Entity.cs",
+              "DocumentMoniker": "C:\\Users\\Yousef_zydan\\source\\repos\\Courses_system\\Domain\\Premitives\\Entity.cs",
+              "RelativeDocumentMoniker": "Domain\\Premitives\\Entity.cs",
+              "ToolTip": "C:\\Users\\Yousef_zydan\\source\\repos\\Courses_system\\Domain\\Premitives\\Entity.cs",
+              "RelativeToolTip": "Domain\\Premitives\\Entity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-06T18:14:05.841Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 80,
+              "Title": "AditableEntity.cs",
+              "DocumentMoniker": "C:\\Users\\Yousef_zydan\\source\\repos\\Courses_system\\Domain\\Premitives\\AditableEntity.cs",
+              "RelativeDocumentMoniker": "Domain\\Premitives\\AditableEntity.cs",
+              "ToolTip": "C:\\Users\\Yousef_zydan\\source\\repos\\Courses_system\\Domain\\Premitives\\AditableEntity.cs",
+              "RelativeToolTip": "Domain\\Premitives\\AditableEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-06T18:34:09.685Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 79,
+              "Title": "EnrolmentCon.cs",
+              "DocumentMoniker": "C:\\Users\\Yousef_zydan\\source\\repos\\Courses_system\\Infrastructure\\Configurations\\EnrolementCon\\EnrolmentCon.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Configurations\\EnrolementCon\\EnrolmentCon.cs",
+              "ToolTip": "C:\\Users\\Yousef_zydan\\source\\repos\\Courses_system\\Infrastructure\\Configurations\\EnrolementCon\\EnrolmentCon.cs",
+              "RelativeToolTip": "Infrastructure\\Configurations\\EnrolementCon\\EnrolmentCon.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAD4vxEAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-06T20:57:23.607Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 84,
+              "Title": "20250806212043_initial.cs",
+              "DocumentMoniker": "C:\\Users\\Yousef_zydan\\source\\repos\\Courses_system\\Infrastructure\\Migrations\\20250806212043_initial.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Migrations\\20250806212043_initial.cs",
+              "ToolTip": "C:\\Users\\Yousef_zydan\\source\\repos\\Courses_system\\Infrastructure\\Migrations\\20250806212043_initial.cs",
+              "RelativeToolTip": "Infrastructure\\Migrations\\20250806212043_initial.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-06T21:20:43.851Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 82,
+              "Title": "Infrastructure.csproj",
+              "DocumentMoniker": "C:\\Users\\Yousef_zydan\\source\\repos\\Courses_system\\Infrastructure\\Infrastructure.csproj",
+              "RelativeDocumentMoniker": "Infrastructure\\Infrastructure.csproj",
+              "ToolTip": "C:\\Users\\Yousef_zydan\\source\\repos\\Courses_system\\Infrastructure\\Infrastructure.csproj",
+              "RelativeToolTip": "Infrastructure\\Infrastructure.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-06T12:50:05.864Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 83,
+              "Title": "Domain.csproj",
+              "DocumentMoniker": "C:\\Users\\Yousef_zydan\\source\\repos\\Courses_system\\Domain\\Domain.csproj",
+              "RelativeDocumentMoniker": "Domain\\Domain.csproj",
+              "ToolTip": "C:\\Users\\Yousef_zydan\\source\\repos\\Courses_system\\Domain\\Domain.csproj",
+              "RelativeToolTip": "Domain\\Domain.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-06T12:43:58.218Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
